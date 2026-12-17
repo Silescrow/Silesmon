@@ -1,5 +1,7 @@
 # SILESMON
 
+> **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
+
 Monster zähmen und kämpfen – mobiles 3D-Browser-Spiel fürs Handy. Hier liegen alle Dateien, die das Spiel benutzt, und die neueste Spielversion.
 
 **Online spielen:** https://silescrow.github.io/SilesmonGithub/
