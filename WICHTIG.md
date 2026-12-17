@@ -42,6 +42,7 @@ Mobiles 3D-Browser-Spiel (Three.js, eine HTML-Datei): Monster zähmen und kämpf
 - ⚠️ `Spielplan.md` im Backup ist noch auf dem Stand **V1.19** – beim nächsten Update auf V1.36+ nachziehen.
 
 ## Zuletzt gemacht (neueste oben)
+- **17.12.2026, 12:45 – Aufgeräumt bei allen Spielen (Wunsch von Erdal):** Bei Silesmon war nichts doppelt oder unnötig, hier wurde nichts gelöscht. Gelöscht wurde nur bei Siles Empire (alte Bäume, alte Earth-Empire-Bilder, 6 doppelte Bilder, alte Versionen), Silescrow Cup (alte App-Icons, 1 doppeltes Bild) und Siles Island (3 doppelte Bilder) – Details in deren WICHTIG.md.
 - **17.12.2026, 12:35 – „10. Alle Versionen“: nur noch die neueste Version** (Wunsch von Erdal: weniger Dateien, die letzte Version ist die wichtigste). Regel bei allen Spielen angepasst: neue Version hochladen, die vorige dort löschen.
 - **17.12.2026, 12:30 – Backup auf die einheitlichen 10 Ordner umgestellt** (bei allen Spielen gleich: 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Figuren · 05. Bilder und Grafiken · 06. Icons und Symbole · 07. Musik · 08. Geräusche und Stimmen · 09. Alt und Reserve · 10. Alle Versionen). Dateien nur verschoben (und einige Namen mit echten Umlauten), nichts gelöscht; README-Ordnertabelle neu. Am Spiel nichts geändert.
 - **17.12.2026** – WICHTIG.md angelegt (gemeinsame Regeln für beide Accounts). Am Spiel nichts geändert.
