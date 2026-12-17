@@ -6,24 +6,26 @@ Monster zähmen und kämpfen – mobiles 3D-Browser-Spiel fürs Handy. Hier lieg
 
 **Online spielen:** https://silescrow.github.io/SilesmonGithub/
 
+Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur eine LIESMICH.md.
+
 | Ordner | Inhalt |
 |---|---|
-| `01. Hauptmenü` | Cover mit eingebautem Logo, Logo-Schriftzug; ältere Cover in `Alt/` |
-| `02. Figurenblätter` | Siles, `Monster/` (10 Monster: `Nummer Name Tier Typ`), `Trainer/` (4 Trainer) |
-| `03. 3D Modelle` | eigene 3D-Modelle als GLB: Fachwerkhaus, Siles mit Skelett (Gehen, Rennen), Tanne |
-| `04. Musik` | Musik fürs Hauptmenü |
-| `05. Geräusche` | Geräusche (noch leer) |
-| `06. Texte` | `Spielplan.md`: Geschichte, Regeln und Reihenfolge – alles, was fürs Spiel beschlossen ist |
-| `07. Vorlagen Bilder` | Vorlagenbilder für 3D-Modelle und Stil (Haus, Siles in T-Pose) |
-| `08. App` | App-Symbole und `manifest.webmanifest` für die installierte App |
-| `09. Alt` | nicht mehr benutzte Dateien (Ladebildschirm) |
+| `01. Hauptmenü und App` | Cover mit Logo, Logo-Schriftzug, `App/` (App-Symbole, Manifest) |
+| `02. Spielplan und Texte` | `Spielplan.md`: Geschichte, Regeln, Reihenfolge |
+| `03. 3D Modelle` | eigene GLB-Modelle: Fachwerkhaus, Siles mit Skelett, Bäume, Brisko … |
+| `04. Figuren` | Siles, `Monster/` (10 Monster: Nummer Name Tier Typ), `Trainer/`, `Dorfbewohner/` |
+| `05. Bilder und Grafiken` | `Vorlagen/` – Vorlagenbilder für Modelle und Stil |
+| `06. Icons und Symbole` | noch leer |
+| `07. Musik` | Musik fürs Hauptmenü |
+| `08. Geräusche und Stimmen` | Geräusche-Liste |
+| `09. Alt und Reserve` | `Hauptmenü alt/` (ältere Cover), `Ladebildschirm/` |
 | `10. Alle Versionen` | nur die neueste Version (`SILESMON V1.36`); jede neue Version kommt dazu |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen` – alle Bilder, Modelle und Töne sind dort eingebaut.
 
 ## Stand
 
-Aktuell: **V1.36** – Hauptmenü mit Cover und Musik, das große Dorf Wiesengrund in 3D mit Tutorial, Gesprächen, Geräuschen und Speichern. Wie es weitergeht, steht in `06. Texte/Spielplan.md`.
+Aktuell: **V1.36** – Hauptmenü mit Cover und Musik, das große Dorf Wiesengrund in 3D mit Tutorial, Gesprächen, Geräuschen und Speichern. Wie es weitergeht, steht in `02. Spielplan und Texte/Spielplan.md`.
 
 ## Monster
 

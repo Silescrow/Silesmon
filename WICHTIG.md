@@ -7,7 +7,8 @@ Erdal arbeitet gleichzeitig mit **zwei Claude-Pro-Accounts** an seinen Spielen. 
 
 **Aufbau – jedes Spiel hat zwei Repos (Siles Empire zusätzlich eine PC-Fassung):**
 - **Spiel-Repo** (Name + „Github“, z. B. SilesmonGithub): Version zum Spielen über GitHub Pages `https://silescrow.github.io/[Repo-Name]/`, nur die nötigen Spieldateien, Hauptdatei immer `index.html`.
-- **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien (Bilder, 3D-Modelle, Musik, Geräusche, Texte, Vorlagen, App-Symbole) in **genau 10 Ordnern** („01. …“ bis „10. Alle Versionen“, mit Punkt, Leerzeichen und echten Umlauten, auch Unterordner; Dateinamen mit Leerzeichen statt Unterstrichen), README.md mit Übersicht, Spielplan/Texte mit allem Beschlossenen, „10. Alle Versionen“: jede neue Version kommt dazu.
+- **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien in **denselben 10 Ordnern bei JEDEM Spiel** (leere Ordner mit LIESMICH.md „noch leer“; Besonderes in Unterordnern; Namen mit Punkt, Leerzeichen, echten Umlauten; Dateinamen mit Leerzeichen statt Unterstrichen):
+  `01. Hauptmenü und App` · `02. Spielplan und Texte` · `03. 3D Modelle` · `04. Figuren` · `05. Bilder und Grafiken` · `06. Icons und Symbole` · `07. Musik` · `08. Geräusche und Stimmen` · `09. Alt und Reserve` · `10. Alle Versionen` (jede neue Version kommt dazu). Dazu README.md mit Übersicht und Spielplan in `02.`
 - **PC-Fassung** (nur Siles Empire: SilesEmpireDesktop): baut per GitHub Actions die Installationsdatei (Releases), nimmt das Spiel immer aus SilesEmpireGithub, Original-Modelle 1:1 in models_hd/.
 
 **Spiele:** Siles Empire (SilesEmpireGithub + Siles-Empire + SilesEmpireDesktop) · Silesmon (SilesmonGithub + Silesmon) · Silescrow Cup (SilescrowCupGithub + Silescrow-Cup) · Siles Island (SilesIslandGithub + Siles-Island). **Spiele nie mischen.**
@@ -41,6 +42,7 @@ Mobiles 3D-Browser-Spiel (Three.js, eine HTML-Datei): Monster zähmen und kämpf
 - ⚠️ `Spielplan.md` im Backup ist noch auf dem Stand **V1.19** – beim nächsten Update auf V1.36+ nachziehen.
 
 ## Zuletzt gemacht (neueste oben)
+- **17.12.2026, 12:30 – Backup auf die einheitlichen 10 Ordner umgestellt** (bei allen Spielen gleich: 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Figuren · 05. Bilder und Grafiken · 06. Icons und Symbole · 07. Musik · 08. Geräusche und Stimmen · 09. Alt und Reserve · 10. Alle Versionen). Dateien nur verschoben (und einige Namen mit echten Umlauten), nichts gelöscht; README-Ordnertabelle neu. Am Spiel nichts geändert.
 - **17.12.2026** – WICHTIG.md angelegt (gemeinsame Regeln für beide Accounts). Am Spiel nichts geändert.
 - **15.12.2026** – Backup neu sortiert: 10 Ordner mit Punkt, Leerzeichen, Umlauten (z. B. „01. Hauptmenü“), Dateinamen mit Leerzeichen; in „10. Alle Versionen“ nur SILESMON V1.36; alter Verlauf zusammengefasst. Spiel nicht geändert.
 - **19.11.2026 – V1.36:** Brisko als echtes 3D-Modell (Baby und erwachsen, mit Skelett).
