@@ -19,7 +19,7 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `07. Musik` | Musik fürs Hauptmenü |
 | `08. Geräusche und Stimmen` | Geräusche-Liste |
 | `09. Alt und Reserve` | `Hauptmenü alt/` (ältere Cover), `Ladebildschirm/` |
-| `10. Alle Versionen` | nur die neueste Version (`SILESMON V1.36`); jede neue Version kommt dazu |
+| `10. Alle Versionen` | nur die neueste Version (`SILESMON V1.36`); bei jedem Update die neue Version hochladen und die vorige löschen |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen` – alle Bilder, Modelle und Töne sind dort eingebaut.
 
